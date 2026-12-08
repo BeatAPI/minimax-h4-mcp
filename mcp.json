@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "minimax-h4": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:BeatAPI/minimax-h4-mcp"
+      ],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}
