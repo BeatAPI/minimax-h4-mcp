@@ -1,32 +1,36 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.BeatAPI/minimax-h4-mcp",
+  "title": "MiniMax H4 & H3 Video MCP — BeatAPI",
   "description": "MiniMax H4 MCP on BeatAPI: live MiniMax H3 (4-30s up to 2K, multimodal refs, from $0.02/s).",
+  "websiteUrl": "https://beatapi.io/minimax-h3-api",
+  "icons": [
+    {
+      "src": "https://beatapi.io/logo-light.png",
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://beatapi.io/logo-dark.png",
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
   "repository": {
     "url": "https://github.com/BeatAPI/minimax-h4-mcp",
     "source": "github"
   },
   "version": "1.2.0",
-  "packages": [
+  "remotes": [
     {
-      "registryType": "npm",
-      "identifier": "@beatapi/minimax-h4-mcp",
-      "version": "1.2.0",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
+      "type": "streamable-http",
+      "url": "https://beatapi.io/mcp",
+      "headers": [
         {
-          "name": "BEATAPI_API_KEY",
-          "description": "BeatAPI Bearer key from https://beatapi.io/dashboard/apikeys",
+          "name": "Authorization",
+          "description": "Bearer <BEATAPI_API_KEY> from https://beatapi.io/dashboard/apikeys",
           "isRequired": true,
           "isSecret": true
-        },
-        {
-          "name": "BEATAPI_MODEL",
-          "description": "Optional model ID override (defaults to minimax-h3)",
-          "isRequired": false,
-          "isSecret": false
         }
       ]
     }
