@@ -1,6 +1,6 @@
 {
   "name": "@beatapi/minimax-h4-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "BeatAPI MCP server for MiniMax H4: MiniMax H4 watchlist integration running today on BeatAPI live MiniMax H3 (4–30s up to 2K, multimodal references, from $0.02/sec).",
   "type": "module",
   "main": "dist/index.js",
@@ -63,5 +63,9 @@
     "@types/node": "^22.15.0",
     "tsx": "^4.19.3",
     "typescript": "^5.8.2"
-  }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.BeatAPI/minimax-h4-mcp"
 }

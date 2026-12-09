@@ -10,13 +10,15 @@
 [![MCP Compatible](https://img.shields.io/badge/MCP-1.0%20Compatible-22c55e?style=flat-square)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
+**[Connect to Hosted MCP](https://beatapi.io/mcp)** in any Streamable HTTP client with a private Bearer credential, or run this local MCP server for model-specific tools and offline pricing inspection. [Client setup guide](https://docs.beatapi.io/integrations/mcp)
+
 > **Watchlist Notice:** MiniMax has not announced a public Hailuo / MiniMax H4 video API yet. This repository ships ready-to-run BeatAPI integrations targeting live **MiniMax H3** (`minimax-h3`), **MiniMax H3 Normal** (`minimax-h3-normal`), **MiniMax H3 Fast** (`minimax-h3-fast`), and **MiniMax H3 Max** (`minimax-h3-max`), with `BEATAPI_MODEL` overridable on Day 0.
 
 Production-ready **TypeScript Model Context Protocol (MCP) server** for **MiniMax H4 / Hailuo 4** on BeatAPI (`POST /v1/videos/tasks`, default live route `minimax-h3`). Supports both **stdio** (Claude Desktop, Claude Code, Cursor, Windsurf, Cline, Glama) and **Streamable HTTP** (`/mcp`) with built-in `Idempotency-Key` protection, local file uploads via `POST /v1/files`, and zero-key offline pricing inspection.
 
 - **Live Model Page & Playground:** [beatapi.io/minimax-h3-api](https://beatapi.io/minimax-h3-api)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
-- **Get a BeatAPI API Key:** [beatapi.io/dashboard/api-keys](https://beatapi.io/dashboard/api-keys)
+- **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
 ## Architecture
 
@@ -97,7 +99,7 @@ git clone https://github.com/BeatAPI/minimax-h4-mcp.git
 cd minimax-h4-mcp
 npm install && npm test
 BEATAPI_API_KEY=sk-your-key npm start            # stdio transport (default)
-BEATAPI_API_KEY=sk-your-key npm run start:http   # Streamable HTTP at http://localhost:8000/mcp
+npm run start:http   # Streamable HTTP at http://localhost:8000/mcp
 ```
 
 ### 4. Docker (stdio & HTTP)
@@ -109,7 +111,7 @@ docker build -t beatapi-minimax-h4-mcp .
 docker run --rm -i -e BEATAPI_API_KEY="$BEATAPI_API_KEY" beatapi-minimax-h4-mcp
 
 # Streamable HTTP mode (remote gateways)
-docker run --rm -p 8000:8000 -e MCP_TRANSPORT=http -e BEATAPI_API_KEY="$BEATAPI_API_KEY" beatapi-minimax-h4-mcp
+docker run --rm -p 127.0.0.1:8000:8000 -e MCP_TRANSPORT=http beatapi-minimax-h4-mcp
 ```
 
 ## Example Agent Prompts
@@ -156,7 +158,7 @@ curl -sS -X POST "https://api.beatapi.io/v1/videos/tasks" \
 
 | Environment Variable | Default | Purpose |
 | --- | --- | --- |
-| `BEATAPI_API_KEY` | *(required for generation)* | Bearer key from [beatapi.io/dashboard/api-keys](https://beatapi.io/dashboard/api-keys). `minimax_h4_pricing_and_specs` works with no key. |
+| `BEATAPI_API_KEY` | *(required for generation)* | Bearer key from [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys). `minimax_h4_pricing_and_specs` works with no key. |
 | `BEATAPI_MODEL` | `minimax-h3` | Runtime model override for Day-0 switching (live options: `minimax-h3`, `minimax-h3-normal`, `minimax-h3-fast`, `minimax-h3-max`). |
 | `BEATAPI_BASE_URL` | `https://api.beatapi.io` | BeatAPI gateway base URL. |
 | `MCP_TRANSPORT` | `stdio` | Set to `http` (or pass `--http`) to serve Streamable HTTP MCP at `/mcp`. |
@@ -178,7 +180,7 @@ curl -sS -X POST "https://api.beatapi.io/v1/videos/tasks" \
 
 | HTTP Status | Meaning | How to Fix |
 | --- | --- | --- |
-| `401 Unauthorized` | Missing or invalid `BEATAPI_API_KEY` | Generate or rotate your Bearer key at [beatapi.io/dashboard/api-keys](https://beatapi.io/dashboard/api-keys). |
+| `401 Unauthorized` | Missing or invalid `BEATAPI_API_KEY` | Generate or rotate your Bearer key at [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys). |
 | `402 Payment Required` | Insufficient USD balance for selected tier | Top up your BeatAPI balance; failed jobs are refunded automatically. |
 | `413 / 415` | Upload file exceeds size limit or unsupported MIME | Keep images/audio ≤ 50 MB and videos ≤ 100 MB; send raw bytes with exact `Content-Type` & `Content-Length`. |
 | `422 Unprocessable Entity` | Parameter outside live model contract | Verify resolution, aspect ratio, duration, and reference counts against the live model spec. |
@@ -215,6 +217,9 @@ Runs strict TypeScript compilation (`tsc`) plus an end-to-end stdio JSON-RPC int
 
 ## Related BeatAPI Projects
 
+- **MiniMax H3 API Pricing & Provider Comparison:** [beatapi.io/blog/minimax-h3-api-pricing](https://beatapi.io/blog/minimax-h3-api-pricing)
+- **MiniMax H3 Multimodal Reference Tutorial:** [beatapi.io/blog/minimax-h3-multimodal-reference-tutorial](https://beatapi.io/blog/minimax-h3-multimodal-reference-tutorial)
+- **MiniMax H3 Prompt Guide:** [beatapi.io/blog/minimax-h3-prompt-guide](https://beatapi.io/blog/minimax-h3-prompt-guide)
 - **Live BeatAPI Model Page & Playground:** [beatapi.io/minimax-h3-api](https://beatapi.io/minimax-h3-api)
 - **MiniMax H3 Max API:** [beatapi.io/minimax-h3-max-api](https://beatapi.io/minimax-h3-max-api)
 - **BeatAPI Model Directory:** [beatapi.io/models](https://beatapi.io/models)
