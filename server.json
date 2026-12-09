@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.BeatAPI/minimax-h4-mcp",
-  "description": "MiniMax H4 watchlist integration running today on BeatAPI live MiniMax H3 (4–30s up to 2K, multimodal references, from $0.02/sec).",
+  "description": "MiniMax H4 MCP on BeatAPI: live MiniMax H3 (4-30s up to 2K, multimodal refs, from $0.02/s).",
   "repository": {
     "url": "https://github.com/BeatAPI/minimax-h4-mcp",
     "source": "github"
