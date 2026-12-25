@@ -1,7 +1,7 @@
 {
   "name": "@beatapi/minimax-h4-mcp",
   "version": "1.2.0",
-  "description": "BeatAPI MCP server for MiniMax H4: MiniMax H4 watchlist integration running today on BeatAPI live MiniMax H3 (4–30s up to 2K, multimodal references, from $0.02/sec).",
+  "description": "MiniMax H4 API preview with MCP server. Run MiniMax H3 examples today and keep a baseline for future comparisons.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -44,7 +44,7 @@
   ],
   "author": "BeatAPI <support@beatapi.io>",
   "license": "MIT",
-  "homepage": "https://beatapi.io/minimax-h3-api",
+  "homepage": "https://beatapi.io/minimax-h4-api",
   "repository": {
     "type": "git",
     "url": "https://github.com/BeatAPI/minimax-h4-mcp.git"

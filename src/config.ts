@@ -6,9 +6,9 @@ export const MODEL_ENDPOINT = "/v1/videos/tasks";
 export const LIVE_PAGE_URL = "https://beatapi.io/minimax-h3-api";
 
 export const MODEL_SPECS = {
-  "displayName": "MiniMax H4",
+  "displayName": "MiniMax H3 (H4 preview)",
   "status": "watchlist",
-  "watchlistNote": "MiniMax has not announced a public Hailuo / MiniMax H4 video API yet. This repository ships ready-to-run BeatAPI integrations targeting live **MiniMax H3** (`minimax-h3`), **MiniMax H3 Normal** (`minimax-h3-normal`), **MiniMax H3 Fast** (`minimax-h3-fast`), and **MiniMax H3 Max** (`minimax-h3-max`), with `BEATAPI_MODEL` overridable on Day 0.",
+  "watchlistNote": "H4 is in preview. All generation examples, limits and price estimates use H3.",
   "maker": "MiniMax (Hailuo AI)",
   "defaultModel": "minimax-h3",
   "supportedLiveModels": [
@@ -71,8 +71,9 @@ export const MODEL_SPECS = {
       "note": "$0.40 per 8s clip (up to 15s)"
     }
   ],
+  "previewPageUrl": "https://beatapi.io/minimax-h4-api",
   "livePageUrl": "https://beatapi.io/minimax-h3-api",
-  "modelsDirectoryUrl": "https://beatapi.io/models",
+  "modelsDirectoryUrl": "https://beatapi.io/model",
   "apiKeysUrl": "https://beatapi.io/dashboard/apikeys"
 } as const;
 

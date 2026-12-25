@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="MiniMax H4 / Hailuo 4 MCP SERVER · STDIO &amp; STREAMABLE HTTP by BeatAPI">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="MiniMax H4 Preview MCP SERVER · STDIO &amp; STREAMABLE HTTP by BeatAPI">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#210b17"/>
@@ -39,27 +39,27 @@
   </g>
 
   <!-- Main Title -->
-  <text x="64" y="150" fill="#ffffff" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">MiniMax H4 / Hailuo 4</text>
+  <text x="64" y="150" fill="#ffffff" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">MiniMax H4 Preview</text>
   <text x="64" y="188" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400">Claude Desktop · Claude Code · Cursor · Windsurf · Cline · Glama</text>
 
   <!-- Price Pill -->
   <g transform="translate(768, 126)">
     <rect width="368" height="44" rx="12" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
-    <text x="184" y="27" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">From $0.02 / sec · High-Volume Ready</text>
+    <text x="184" y="27" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">H3 reference workflow</text>
   </g>
 
   <!-- Feature Pills -->
   <g transform="translate(64, 228)">
     <rect width="248" height="36" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
-    <text x="124" y="23" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Up to 2K Output</text>
+    <text x="124" y="23" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">H3 examples</text>
   </g>
   <g transform="translate(329, 228)">
     <rect width="248" height="36" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
-    <text x="124" y="23" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">4–30s Video</text>
+    <text x="124" y="23" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Video API</text>
   </g>
   <g transform="translate(594, 228)">
     <rect width="248" height="36" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
-    <text x="124" y="23" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">9 Img · 3 Vid · 3 Aud</text>
+    <text x="124" y="23" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">H3 references</text>
   </g>
   <g transform="translate(859, 228)">
     <rect width="248" height="36" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>

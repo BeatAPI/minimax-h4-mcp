@@ -12,5 +12,5 @@ All notable changes to **BeatAPI/minimax-h4-mcp** are documented in this file.
 ## [1.0.0] - 2026-12-08
 
 ### Added
-- Initial release integrating **MiniMax H4 / Hailuo 4** (default live BeatAPI route `minimax-h3`) against `POST https://api.beatapi.io/v1/videos/tasks`, `GET /v1/tasks/{task_id}`, and `POST /v1/files`.
+- Initial release for the **MiniMax H4 preview** (default live BeatAPI route `minimax-h3`) against `POST https://api.beatapi.io/v1/videos/tasks`, `GET /v1/tasks/{task_id}`, and `POST /v1/files`.
 - Automated GitHub Actions CI (`.github/workflows/ci.yml`) validating build and test suite on every push.

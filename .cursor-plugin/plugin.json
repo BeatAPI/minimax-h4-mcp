@@ -1,12 +1,12 @@
 {
   "name": "minimax-h4-mcp",
-  "description": "BeatAPI MCP server for MiniMax H4 (live minimax-h3) in Cursor, Claude, Windsurf, and any MCP client.",
+  "description": "MiniMax H4 API preview with MCP server. Run MiniMax H3 examples today and keep a baseline for future comparisons.",
   "version": "1.2.0",
   "author": {
     "name": "BeatAPI",
     "url": "https://beatapi.io"
   },
-  "homepage": "https://beatapi.io/minimax-h3-api",
+  "homepage": "https://beatapi.io/minimax-h4-api",
   "repository": "https://github.com/BeatAPI/minimax-h4-mcp",
   "license": "MIT",
   "categories": [
